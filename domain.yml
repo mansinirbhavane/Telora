@@ -1,0 +1,150 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - thanks
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - my_name_is
+  - facing_issue
+  - guide_me
+  - sim_upgrade
+  - network_issue
+  - otp_issue
+  - headset
+  - have_to_do
+  - nlu_fallback
+  - port_number
+  - prepaid_to_postpaid
+  - data_plan
+  - store_locator
+  - issue_persists
+
+entities:
+  - BRAND
+  - NAME
+  - NETWORK
+  - NUMBER
+
+slots:
+  BRAND:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: BRAND
+  NAME:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: NAME
+  NETWORK:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: NETWORK
+  NUMBER:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: NUMBER
+
+actions:
+  - action_your_num
+  - validate_form_info
+  - form_info
+  - utter_greet
+  - utter_goodbye
+  - utter_thanks
+  - utter_deny
+  - utter_mood_great
+  - utter_mood_unhappy
+  - utter_iamabot
+  - utter_solution_4G
+  - utter_submit
+  - utter_tell_issue
+  - utter_otp_issue
+  - utter_change_settings
+  - utter_cheer_up
+  - utter_chitchat
+  - utter_default
+  - utter_store_locator
+  - utter_porting_help
+  - utter_data_plan
+  - utter_prepaid_postpaid_migration
+  - utter_upgrade_sim
+  - utter_basic_network_solution
+ 
+
+forms:
+  form_info:
+    required_slots:
+      - BRAND
+      - NAME
+      - NETWORK
+
+responses:
+  utter_greet:
+    - text: "Hello! I am calling from Telora, your telecom service provider. How can I assist you today?"
+
+  utter_goodbye:
+    - text: "Thank you for contacting Telora. Have a great day!"
+
+  utter_thanks:
+    - text: "You're welcome! Glad to assist you."
+
+  utter_deny:
+    - text: "Alright, no worries. Let me know if you need anything else."
+
+  utter_mood_great:
+    - text: "That's wonderful to hear! How can I assist you today?"
+
+  utter_mood_unhappy:
+    - text: "Sorry to hear that. Let me help resolve your issue."
+
+  utter_iamabot:
+    - text: "I am an AI assistant from Telora, here to help you with your telecom needs."
+
+  utter_solution_4G:
+    - text: "To use 4G services, please visit the nearest Telora store for a SIM upgrade."
+
+  utter_submit:
+    - text: "Just to confirm, your name is {NAME}, you're using {BRAND} handset, and your network is {NETWORK}. Is that correct?"
+
+  utter_tell_issue:
+    - text: "Thanks for confirming. Please describe the issue you're facing."
+
+  utter_upgrade_sim:
+    - text: "To upgrade your SIM to 4G, please visit your nearest Telora store."
+
+  utter_otp_issue:
+    - text: "If you're facing OTP delivery issues, please ensure your network is stable and restart your phone. If it persists, contact customer care."
+
+  utter_change_settings:
+    - text: "Please check your mobile network settings; your SIM and handset must support the network mode you're trying to use."
+
+  utter_cheer_up:
+    - text: "Here's something to brighten your day! Let's get your issue sorted. 😊"
+
+  utter_chitchat:
+    - text: "I'm here to assist with telecom-related queries. How can I help you today?"
+
+  utter_default:
+    - text: "I didn't quite understand that. Could you please rephrase?"
+
+  utter_store_locator:
+    - text: "You can find your nearest Telora store at: https://telora.com/store-locator"
+
+  utter_porting_help:
+    - text: "To port your number to Telora, send PORT <your_number> to 1900. Visit the store with your documents to complete the process."
+
+  utter_data_plan:
+    - text: "You can check the latest data plans at: https://telora.com/data-plans or ask me for suggestions."
+
+  utter_prepaid_postpaid_migration:
+    - text: "To migrate from Prepaid to Postpaid, please visit your nearest Telora storeINCIPAL with ID proof. You can enjoy exclusive postpaid benefits."
+  utter_basic_network_solution:
+    - text: "Let's try some basic troubleshooting. Please restart your phone and ensure you're in an area with good signal strength. Did this resolve your network issue?"

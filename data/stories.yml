@@ -1,0 +1,112 @@
+version: "3.1"
+
+stories:
+
+- story: greet user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- story: thanks response
+  steps:
+    - intent: thanks
+    - action: utter_thanks
+
+- story: bot identity confirmation
+  steps:
+    - intent: bot_challenge
+    - action: utter_iamabot
+
+- story: user shares name
+  steps:
+    - intent: my_name_is
+    - action: action_your_num
+
+- story: basic network issue handling
+  steps:
+    - intent: network_issue
+    - action: utter_basic_network_solution
+    - intent: issue_persists
+    - action: form_info
+    - active_loop: form_info
+
+- story: after form completion ask issue
+  steps:
+    - intent: affirm
+    - action: utter_tell_issue
+
+- story: user describes detailed network issue
+  steps:
+    - intent: facing_issue
+    - action: utter_otp_issue
+
+- story: guide user for 4G solution
+  steps:
+    - intent: have_to_do
+    - action: utter_solution_4G
+
+- story: upgrade SIM request
+  steps:
+    - intent: sim_upgrade
+    - action: utter_upgrade_sim
+
+- story: OTP delivery issue handling
+  steps:
+    - intent: otp_issue
+    - action: utter_otp_issue
+
+- story: user asking for guidance
+  steps:
+    - intent: guide_me
+    - action: utter_change_settings
+
+- story: user provides handset details
+  steps:
+    - intent: headset
+    - action: form_info
+    - active_loop: form_info
+
+- story: port number process
+  steps:
+    - intent: port_number
+    - action: utter_porting_help
+
+- story: prepaid to postpaid migration
+  steps:
+    - intent: prepaid_to_postpaid
+    - action: utter_prepaid_postpaid_migration
+
+- story: ask for data plans
+  steps:
+    - intent: data_plan
+    - action: utter_data_plan
+
+- story: store location query
+  steps:
+    - intent: store_locator
+    - action: utter_store_locator
+
+- story: positive mood response
+  steps:
+    - intent: mood_great
+    - action: utter_mood_great
+
+- story: negative mood response
+  steps:
+    - intent: mood_unhappy
+    - action: utter_mood_unhappy
+
+- story: user denies action
+  steps:
+    - intent: deny
+    - action: utter_deny
+
+- story: fallback/default message
+  steps:
+    - intent: nlu_fallback
+    - action: utter_default

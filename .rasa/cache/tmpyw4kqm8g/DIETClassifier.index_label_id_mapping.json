@@ -1,0 +1,23 @@
+{
+  "0": "affirm",
+  "1": "bot_challenge",
+  "2": "data_plan",
+  "3": "deny",
+  "4": "facing_issue",
+  "5": "goodbye",
+  "6": "greet",
+  "7": "guide_me",
+  "8": "have_to_do",
+  "9": "headset",
+  "10": "issue_persists",
+  "11": "mood_great",
+  "12": "mood_unhappy",
+  "13": "my_name_is",
+  "14": "network_issue",
+  "15": "otp_issue",
+  "16": "port_number",
+  "17": "prepaid_to_postpaid",
+  "18": "sim_upgrade",
+  "19": "store_locator",
+  "20": "thanks"
+}

@@ -1,0 +1,118 @@
+version: "3.1"
+
+rules:
+
+- rule: Greet the user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Respond to thanks
+  steps:
+    - intent: thanks
+    - action: utter_thanks
+
+- rule: User wants to upgrade SIM
+  steps:
+    - intent: sim_upgrade
+    - action: utter_upgrade_sim
+
+- rule: User reports network issue
+  steps:
+    - intent: network_issue
+    - action: utter_basic_network_solution
+
+- rule: Issue persists after basic troubleshooting
+  steps:
+    - intent: issue_persists
+    - action: form_info
+    - active_loop: form_info
+
+- rule: Handle handset input
+  steps:
+    - intent: headset
+    - action: form_info
+    - active_loop: form_info
+
+- rule: Submit form after collecting slots
+  condition:
+    - active_loop: form_info
+  steps:
+    - action: form_info
+    - active_loop: null
+    - action: utter_submit
+
+- rule: Handle user affirms after form
+  steps:
+    - intent: affirm
+    - action: utter_tell_issue
+
+- rule: Handle detailed issue after confirmation
+  steps:
+    - intent: facing_issue
+    - action: utter_otp_issue
+
+- rule: Handle 4G SIM upgrade process explanation
+  steps:
+    - intent: have_to_do
+    - action: utter_solution_4G
+
+- rule: Bot identity confirmation
+  steps:
+    - intent: bot_challenge
+    - action: utter_iamabot
+
+- rule: OTP delivery issue help
+  steps:
+    - intent: otp_issue
+    - action: utter_otp_issue
+
+- rule: General user guidance
+  steps:
+    - intent: guide_me
+    - action: utter_change_settings
+
+- rule: Help user with porting
+  steps:
+    - intent: port_number
+    - action: utter_porting_help
+
+- rule: Help user with prepaid to postpaid migration
+  steps:
+    - intent: prepaid_to_postpaid
+    - action: utter_prepaid_postpaid_migration
+
+- rule: Provide data plan information
+  steps:
+    - intent: data_plan
+    - action: utter_data_plan
+
+- rule: Locate nearest store
+  steps:
+    - intent: store_locator
+    - action: utter_store_locator
+
+- rule: Handle positive mood
+  steps:
+    - intent: mood_great
+    - action: utter_mood_great
+
+- rule: Handle unhappy mood
+  steps:
+    - intent: mood_unhappy
+    - action: utter_mood_unhappy
+
+- rule: Handle user denial
+  steps:
+    - intent: deny
+    - action: utter_deny
+
+- rule: Fallback/default handling
+  steps:
+    - intent: nlu_fallback
+    - action: utter_default

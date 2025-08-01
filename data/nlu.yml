@@ -1,0 +1,208 @@
+version: "3.1"
+
+nlu:
+
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - good morning
+    - good evening
+    - hey there
+    - hi there
+    - hi, I need help
+    - hello, can you assist me?
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you around
+    - see you later
+    - talk to you later
+    - thanks, bye
+
+- intent: thanks
+  examples: |
+    - thank you
+    - thanks a lot
+    - thank you so much
+    - thx
+    - thanks
+    - many thanks
+    - really appreciate it
+    - thanks for the help
+
+- intent: affirm
+  examples: |
+    - yes
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - exactly
+    - you are right
+    - absolutely
+
+- intent: deny
+  examples: |
+    - no
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - nope
+
+- intent: mood_great
+  examples: |
+    - perfect
+    - very good
+    - great
+    - amazing
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I'm good
+    - I am happy
+
+- intent: mood_unhappy
+  examples: |
+    - sad
+    - very sad
+    - unhappy
+    - bad
+    - very bad
+    - awful
+    - terrible
+    - not very good
+    - extremely sad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+    - is this automated?
+    - are you real?
+
+- intent: my_name_is
+  examples: |
+    - My name is [Mansi](NAME)
+    - I am [Ashish](NAME)
+    - You can call me [Rahul](NAME)
+    - It's [Innovate](NAME)
+    - [Ashish](NAME)
+    - [Rahul](NAME)
+    - [Innovate](NAME)
+    - people call me [Neha](NAME)
+
+- intent: facing_issue
+  examples: |
+    - I am facing network issues. Every time I give a call, there is a call drop after connection. Sometimes it also takes more than 2 minutes to connect a call.
+    - facing network issues every time I make a call. Sometime it takes a time longer than usual.
+    - my internet keeps disconnecting
+    - network disappears sometimes
+
+- intent: guide_me
+  examples: |
+    - Could you please guide me?
+    - could you suggest me how to do that?
+    - guide me how to do it
+    - i don't know how to do it
+    - please tell me what to do
+
+- intent: sim_upgrade
+  examples: |
+    - I want to upgrade to 5G
+    - How can I upgrade to 5G
+    - I want a new 5G sim
+    - Can I get a 5G sim card?
+    - Help me upgrade to 5G
+    - sim upgrade needed
+    - I need to switch to 5G
+
+- intent: network_issue
+  examples: |
+    - Actually, I gave a call regarding the network issues on [4G](NETWORK).
+    - I called regarding network issue with [5G](NETWORK)
+    - I am facing the network issue on [4G](NETWORK)
+    - my [4G](NETWORK) network is unstable
+    - calls are dropping on [5G](NETWORK)
+    - I can't make calls properly on [4G](NETWORK)
+    - [5G](NETWORK) internet is slow
+    - facing signal problem on [4G](NETWORK)
+
+- intent: otp_issue
+  examples: |
+    - I am not getting OTP
+    - OTP not received
+    - facing OTP problem
+    - unable to receive OTP
+    - OTP is delayed
+    - I have OTP issue
+
+- intent: headset
+  examples: |
+    - I am using a [samsung](BRAND) phone.
+    - I have [One plus](BRAND) mobile
+    - I am using [one plus](BRAND) mobile
+    - I use [I-phone](BRAND)
+    - I prefer [I-phone](BRAND)
+    - i am using [one plus](BRAND) mobile
+    - i am using [sam sung](BRAND) mobile
+    - i am using [oneplus](BRAND) mobile
+    - i am using [nokia](BRAND) mobile
+    - I use [Realme](BRAND)
+    - I use [Vivo](BRAND)
+
+- intent: have_to_do
+  examples: |
+    - What will I have to do to get a 4G SIM for the same number?
+    - What is the procedure to get the 4G SIM for the same number
+    - process to get the 4G SIM for the same number
+    - How can I get a 4G SIM with same number?
+    - what are the steps to get new sim with same number
+
+- intent: port_number
+  examples: |
+    - I want to port my number to your network
+    - How can I port my number?
+    - I want to change my network
+    - help me with number porting
+    - process to port my number
+
+- intent: prepaid_to_postpaid
+  examples: |
+    - I want to convert to postpaid
+    - How to migrate to postpaid
+    - I want to shift from prepaid to postpaid
+    - Help me switch to postpaid plan
+
+- intent: data_plan
+  examples: |
+    - What are your data plans?
+    - Tell me about latest internet offers
+    - I want details of data recharge
+    - Suggest me good internet packs
+
+- intent: store_locator
+  examples: |
+    - Where is your nearest store?
+    - I want store location
+    - Help me find nearby store
+    - Where can I visit your customer center?
+
+
+
+- intent: issue_persists
+  examples: |
+    - It didn't work
+    - The issue is still there
+    - Still facing the problem
+    - No, it’s not resolved
+    - The network issue persists
+    - Still having trouble
